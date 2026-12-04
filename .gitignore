@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local settings
+.env
+.streamlit/secrets.toml
+.claude/
+.vscode/
+.idea/
+
+# OS / Office temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Third-party ERAN checkout and its compiled libraries (about 100 MB).
+# Optional; get it from https://github.com/eth-sri/ERAN
+/ERAN/
+
+# Superseded deck, its generator scripts and their output.
+# The current deck, DeepPoly_Presentation_v2.pptx, IS tracked.
+/DeepPoly_Presentation.pptx
+/DeepPoly_Lecture_Master*.pptx
+/generate_deck.py
+/generate_perfect_figures.py
+/generate_slide_figures.py
+/slides_figures/
+/_preview_grid.png
+
+# Deliberately tracked, do not ignore:
+#   models/*.onnx         trained network used for inference
+#   data/mnist_test.csv   test images used by the app, CLI and tests
+#   DeepPoly.pdf, DeepPoly_Presentation_v2.pptx
